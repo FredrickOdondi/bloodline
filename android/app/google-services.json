@@ -1,0 +1,34 @@
+{
+  "project_info": {
+    "project_number": "711796031735",
+    "project_id": "lifeline-51866",
+    "storage_bucket": "lifeline-51866.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:711796031735:android:5a2bba6c9978c142f913f2",
+        "android_client_info": {
+          "package_name": "com.bloodline.bloodline"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "711796031735-9f5n4hp556qeviqe51bsbd.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBwvyS7Pep3ZBMcFM52NZ3wRcPCFql7O08"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
